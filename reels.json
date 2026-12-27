@@ -1,0 +1,10 @@
+{
+  "_izoh": "Faqat 'partners' ichidagi hamkorning videosi ilovada chiqadi. yt: YouTube Shorts havolasi, yoki mp4: https havola. contact: 'Hamkor bo'lish' tugmasi uchun Telegram username.",
+  "_namuna": {
+    "partners": {"ali": {"name": "Ali Valiyev", "role": "Avtomaktab o'qituvchisi", "tg": "username"}},
+    "videos": [{"p": "ali", "yt": "https://youtube.com/shorts/XXXXXXXXXXX", "title": "Aylanma chorrahadan o'tish"}]
+  },
+  "contact": "",
+  "partners": {},
+  "videos": []
+}
